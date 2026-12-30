@@ -1,0 +1,18 @@
+{
+  "token": "",
+  "aesKey": "",
+  "aesIv": "",
+  "studentId": "",
+  "projectId": 1,
+  "roundId": "",
+  "roundTurn": 3,
+  "roundName": "",
+  "expectedBegin": "2026-12-28 09:00:00",
+  "targets": [],
+  "timing": {
+    "peakIntervalMs": 600,
+    "normalIntervalMs": 4000,
+    "leadMs": 15000,
+    "peakEarlySec": 300
+  }
+}
